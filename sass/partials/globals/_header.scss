@@ -1,0 +1,12 @@
+.header-partial-b3c1ef {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:relative;
+    z-index:1;
+    .meta{
+        @media(max-width:768px){
+            display:none;
+        }
+    }
+}

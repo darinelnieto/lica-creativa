@@ -1,0 +1,53 @@
+.footer-partial-088a7a {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+    flex-wrap: wrap;
+    @media(max-width: 768px){
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    .contact{
+        @media(max-width:768px){
+            text-align: center;
+        }
+        .label{
+            font-size: .6rem;
+            letter-spacing: .28em;
+            text-transform: uppercase;
+            color: rgba(244, 241, 236, .5);
+            margin-bottom: .7rem;
+        }
+        a, span{
+            display: block;
+            font-size: .85rem;
+            font-weight: 300;
+            margin-bottom: .3rem;
+            color: rgba(244, 241, 236, .85);
+            text-decoration: none;
+            transition: color .3s;
+            &:hover{
+                color: $white;
+            }
+        }
+    }
+    .socials {
+        display: flex;
+        gap: 1.6rem;
+        align-items: center;
+        a {
+            font-size: .68rem;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            color: rgba(244, 241, 236, .7);
+            text-decoration: none;
+            transition: color .3s;
+            &:hover{
+                color: $white;
+            }
+        }
+    }
+}

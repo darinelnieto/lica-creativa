@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+$title: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+$text: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+/*======== Function width ========*/
+$movil: 480;
+$desktop: 1920;
+@function scaleVW($size, $viewportWidth) {
+    @return calc(($size * 100) / $viewportWidth) * 1vw;
+}
+@function LH($lineheight, $fontSize) {
+    @return calc($lineheight / $fontSize);
+}
+// Colors
+$bg: #15130F;
+$cream: #F4F1EC;
+$line: rgba(255,255,255,.18);
+$ease: cubic-bezier(.22, 1, .36, 1);
+$white: #ffffff;
+*{
+    font-family:$text;
+    font-weight: 300;
+    color: $cream;
+    -webkit-font-smoothing: antialiased;
+}
+#page{
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    padding: 2.4rem 4vw;
+    gap: 2rem;
+    @media(max-width:768px){
+        padding: 1.8rem 6vw 2.5rem;
+        gap: 2.5rem;
+    }
+}
+.brand {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    color: $cream;
+    text-decoration: none;
+}
+.name {
+    font-family: $title;
+    font-size: 1.5rem;
+    letter-spacing: .01em;
+}
+.tag {
+    font-size: .55rem;
+    letter-spacing: .4em;
+    text-transform: uppercase;
+    margin-top: .4rem;
+    opacity: .8;
+}
+.meta {
+    font-size: .66rem;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    opacity: .75;
+}
+// Globals styles
+.r {
+    opacity: 0;
+    transform: translateY(24px);
+    animation: rev 1.3s $ease forwards;
+}
+.d1 {
+    animation-delay: .15s;
+}
+.d2 {
+    animation-delay: .32s;
+}
+.d3 {
+    animation-delay: .5s;
+}
+.d4 {
+    animation-delay: .68s;
+}
+.d5 {
+    animation-delay: .86s;
+}
+.sub {
+    max-width: 48ch;
+    font-size: clamp(1rem, 1.4vw, 1.18rem);
+    line-height: 1.55;
+    color: rgba(244, 241, 236, .85);
+    font-weight: 300;
+}
+.eyebrow {
+    font-size: .7rem;
+    letter-spacing: .42em;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 1.2em;
+    opacity: .85;
+}
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: .9rem;
+    background: $cream;
+    color: $bg;
+    padding: .6rem 2.4rem;
+    border-radius: 60px;
+    font-size: .74rem;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform .4s $ease, background .35s;
+    margin-top: .6rem;
+    .arrow {
+        transition: transform .35s $ease;
+        color: $bg;
+        font-size: 1.2rem
+    }
+    &:hover{
+        background: #fff;
+        color: $bg;
+        .arrow {
+            transform: translateX(5px);
+        }
+    }
+}
+@keyframes rev{
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}

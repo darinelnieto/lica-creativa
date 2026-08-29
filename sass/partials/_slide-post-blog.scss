@@ -1,0 +1,57 @@
+.slide-post-blog-partial-154eb7 {
+    @media(max-width:768px){
+        padding-bottom:0;
+    }
+    .title-content{
+        display:flex;
+        flex-direction: column-reverse;
+        margin-bottom: 4rem;
+        .eyebrow {
+            margin-bottom: 1.5rem;
+            font-size: .66rem;
+            letter-spacing: .32em;
+        }
+        h2{
+            margin:0;
+        }
+    }
+    .wedding-list{
+        display:flex;
+        flex-direction:column;
+        gap: 1.5rem;
+        .wedding{
+            .event-item{
+                color:$bg;
+                .event-name{
+                    font-family: $title;
+                    font-size: clamp(1.3rem,3vw,1.7rem);
+                    font-weight: 300;
+                    line-height: .98;
+                    letter-spacing: -.015em;
+                    @media(max-width:768px){
+                        margin-bottom: 1rem;
+                    }
+                }
+                .gallery-slide{
+                    opacity:0;
+                    transition: opacity .2s ease;
+                    .owl-stage{
+                        transition-timing-function: linear !important;
+                    }
+                    .item{
+                        overflow: hidden;
+                        max-height: 70vh;
+                        display:flex;
+                        align-items:center;
+                        justify-content:center;
+                        img{
+                            width:100%;
+                            object-fit:cover;
+                            object-position:center;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

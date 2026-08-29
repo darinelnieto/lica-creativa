@@ -1,0 +1,1 @@
+// JS for partial: text_column_with_cta\n

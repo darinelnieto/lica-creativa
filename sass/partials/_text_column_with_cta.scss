@@ -1,0 +1,17 @@
+.text-column-with-cta-partial-4a30c8 {
+    padding: clamp(6rem,16vw,10rem) 4vw;
+    .content{
+        h2{
+            font-size:clamp(2.6rem, 9vw, 8rem) !important;
+        }
+        p{
+            color: $ink-soft;
+            margin: 1.6rem auto 2.8rem;
+            @media(max-width:768px){
+                br{
+                    display: none;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,13 @@
+.text-block-partial-56f3e4 {
+    padding: clamp(4rem,16vw,10rem) 4vw;
+    @media(max-width:768px){
+        padding-bottom:0;
+    }
+    .content{
+        margin:0 auto;
+        text-align:center;
+        h2:last-child,  h3:last-child,  h4:last-child,  h5:last-child,  h6:last-child,  p:last-child{
+            margin-bottom:0;
+        }
+    }
+}

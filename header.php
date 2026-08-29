@@ -24,8 +24,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 </head>
 
 <body <?php body_class(); ?>>
-<div id="page"> <!-- +Page container -->
+<div <?php if ( is_page_template( 'templates/under-construction-template.php' ) ) : ?> id="page"<?php endif; ?>> <!-- +Page container -->
 
-  <header id="header-wrapper" class="<?php if(is_front_page() === true): ?>home<?php endif; ?>">
+  <header id="header-wrapper" class="<?php if ( !is_page_template( 'templates/under-construction-template.php' ) ): ?>home<?php endif; ?>">
     <?php get_template_part('/partials/globals/header'); ?>
   </header>

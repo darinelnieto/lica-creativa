@@ -1,0 +1,1 @@
+// JS for partial: home_hero\n

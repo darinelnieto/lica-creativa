@@ -1,0 +1,1 @@
+// JS for partial: two_column_image_and_texts\n

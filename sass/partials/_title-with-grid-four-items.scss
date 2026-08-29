@@ -1,0 +1,48 @@
+.title-with-grid-four-items-partial-456d02 {
+    padding: clamp(5rem,11vw,9rem) 0;
+    .content{
+        width:90%;
+        @media(max-width:768px){
+            width:100%;
+        }
+    }
+    .title-content{
+        display:flex;
+        flex-direction: column-reverse;
+        margin-bottom: 4rem;
+        .eyebrow {
+            margin-bottom: 1.5rem;
+            @media(max-width:768px){
+                margin-bottom: 7px;
+            }
+        }
+        h2{
+            max-width: 18ch;
+        }
+    }
+    .grid-content{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 3rem;
+        border-top: .2px solid $bg;
+        padding-top:3rem;
+        @media(max-width:768px){
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+        }
+        .col{
+            .eyebrow {
+                margin-bottom: 1.4rem;
+                color: $ink-soft;
+            }
+            h3 {
+                font-size: 1.4rem !important;
+                margin-bottom: .6rem;
+                font-weight:500 !important;
+            }
+            p {
+                color: $ink-soft;
+            }
+        }
+    }
+}

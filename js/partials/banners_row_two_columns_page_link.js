@@ -1,0 +1,1 @@
+// JS for partial: banners_row_two_columns_page_link\n

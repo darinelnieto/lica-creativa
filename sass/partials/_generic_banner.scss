@@ -1,0 +1,44 @@
+.generic-banner-partial-0a7991 {
+    position: relative;
+    height: 80vh;
+    overflow: hidden;
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    .hero-image{
+        filter: brightness(.78);
+        transform: scale(1.04);
+        animation: slowzoom 14s $ease forwards;
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position:absolute;
+        top:0;
+        left:0;
+    }
+    .hero-texts{
+        width:100%;
+        height:max-content;
+        position:relative;
+        z-index:1;
+        color: $white;
+        display:flex;
+        flex-direction: column-reverse;
+        padding-bottom:7vh;
+        .eyebrow{
+            margin-bottom: 1.2rem;
+        }
+        .title{
+            margin-bottom:0;
+        }
+    }
+}
+@keyframes slowzoom{
+    0%{
+        transform: none;
+    }
+    100% {
+        transform: scale(1.12);
+    }
+}

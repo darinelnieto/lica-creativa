@@ -11,7 +11,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 ?>
 
 <footer id="footer-wrapper">
-    <?php get_template_part('partials/globals/footer'); ?>
+    <?php if(is_page_template( 'templates/under-construction-template.php' ) ){
+        get_template_part('partials/globals/footer');
+    }else{
+        get_template_part('partials/globals/footer-dark');
+    }; ?>
 </footer>
 
 </div>

@@ -1,0 +1,1 @@
+// JS for partial: generic_banner\n

@@ -20,8 +20,22 @@ $label = get_field('label', 'option');
 ?>
 <div class="header-partial-b3c1ef">
     <a href="<?= home_url(); ?>" class="brand r">
-      <span class="name"><?= $logo['title'] ?? ''; ?></span>
-      <span class="tag"><?= $logo['short_description'] ?? ''; ?></span>
+      <?= wp_get_attachment_image($logo, 'large', false, array(
+		'class' => 'name',
+		'fetchpriority' => 'high',
+        'loading' => 'eager',
+		'style' => 'width: 71px; height:auto;'
+	  )); ?>
     </a>
-    <p class="meta r d1"><?= $label ?? ''; ?></p>
+    <?php wp_nav_menu(array(
+        'menu' => 'Header menu',
+        'fallback_cb'    => false,
+        'container'      => 'nav',
+        'container_class' => 'navlinks'
+    )); ?>
+    <button class="menu-btn">
+        <span class="bar top"></span>
+        <span class="bar center"></span>
+        <span class="bar bottom"></span>
+    </button>
 </div>

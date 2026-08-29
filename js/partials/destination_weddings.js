@@ -1,0 +1,1 @@
+// JS for partial: destination_weddings\n

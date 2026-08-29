@@ -9,11 +9,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-get_header();
+// $posttype = get_post_type();
+get_template_part('templates/single-post-template');
 ?>
-
-<main id="sajo-single">
-	
-</main>
-
-<?php get_footer(); ?>

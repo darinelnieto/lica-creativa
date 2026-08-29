@@ -122,3 +122,68 @@ function sajo_register_acf_options_pages() {
   ));
 }
 add_action('acf/init', 'sajo_register_acf_options_pages');
+// CPT Bodas
+add_theme_support('post-thumbnails');
+add_post_type_support( 'weddings', 'thumbnail' );
+function wedding_post(){
+  /*====== Argument post type =====*/
+  $services = array(
+    'public' => true,
+    'has_archive' => true,
+    'label'  => 'Weddings',
+    'menu_icon' => 'dashicons-heart',
+    'supports' => ['title', 'editor', 'thumbnail'],
+    'taxonomies' => array('wedding_cat', 'destination')
+  );
+  /*============ Register post type ============*/
+  register_post_type('weddings', $services);
+  /*============ Categories ============*/
+  $category = array(
+    'name' => _x('Category', 'taxonomy general name'),
+    'singular_name' => _x('Category', 'taxonomy singular name'),
+    'search_items' =>  __('Search Category'),
+    'all_items' => __('All Category'),
+    'parent_item' => __('Parent Category'),
+    'parent_item_colon' => __('Parent Category:'),
+    'edit_item' => __('Edit Category'),
+    'update_item' => __('Update Category'),
+    'add_new_item' => __('Add New Category'),
+    'new_item_name' => __('New Category Name'),
+    'menu_name' => __('Category'),
+  );
+  /*========== Register taxonomy ==========*/
+  register_taxonomy('wedding_cat', array('weddings'), array(
+    'hierarchical' => true,
+    'labels' => $category,
+    'show_ui' => true,
+    'show_in_rest' => true,
+    'show_admin_column' => true,
+    'query_var' => true,
+    'rewrite' => array('slug' => 'wedding_cat'),
+  ));
+  /*============ Destination ============*/
+  $category = array(
+    'name' => _x('Destino', 'taxonomy general name'),
+    'singular_name' => _x('Destino', 'taxonomy singular name'),
+    'search_items' =>  __('Search Destino'),
+    'all_items' => __('All Destino'),
+    'parent_item' => __('Parent Destino'),
+    'parent_item_colon' => __('Parent Destino:'),
+    'edit_item' => __('Edit Destino'),
+    'update_item' => __('Update Destino'),
+    'add_new_item' => __('Add New Destino'),
+    'new_item_name' => __('New Destino Name'),
+    'menu_name' => __('Destino'),
+  );
+  /*========== Register taxonomy ==========*/
+  register_taxonomy('destination', array('weddings'), array(
+    'hierarchical' => true,
+    'labels' => $category,
+    'show_ui' => true,
+    'show_in_rest' => true,
+    'show_admin_column' => true,
+    'query_var' => true,
+    'rewrite' => array('slug' => 'destino'),
+  ));
+}
+add_action('init', 'wedding_post', 3);

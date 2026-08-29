@@ -10,12 +10,22 @@
         padding: 2rem 0;
     }
     .eyebrow{
+        font-size: .7rem;
+        letter-spacing: .42em;
+        text-transform: uppercase;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.2em;
+        opacity: .85;
+        color: $cream;
+        margin-bottom:0;
         &::after, &::before{
             content: "";
             width: 38px;
             height: 1px;
-            background: currentColor;
+            background: $cream;
             opacity: .7;
+            display:block;
         }
     }
     h1{
@@ -25,6 +35,7 @@
         letter-spacing: -.015em;
         font-size: clamp(3.2rem, 13vw, 12rem);
         max-width: 14ch;
+        color:$cream;
         em {
             font-family: $title;
             font-style: italic;

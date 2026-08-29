@@ -2,9 +2,29 @@
 
 // sajo include zone (don't delete anything below)
 // #SajoPartials
+@import "./partials/contact-section";
+@import "./partials/single-blog/text-and-slide";
+@import "./partials/single-blog/text-content";
+@import "./partials/single-blog/gallery-slide";
+@import "./partials/single-blog/blog-hero";
+@import "./partials/slide-post-blog";
+@import "./partials/title-with-grid-four-items";
+@import "./partials/two_column_image_and_texts";
+@import "./partials/title_with_grid_texts";
+@import "./partials/generic_banner";
+@import "./partials/globals/footer-dark";
+@import "./partials/text_column_with_cta";
+@import "./partials/destination_weddings";
+@import "./partials/banners_row_two_columns_page_link";
+@import "./partials/text-block";
+@import "./partials/banners_row_two_columns";
+@import "./partials/banner-image";
+@import "./partials/home_hero";
 @import "./partials/globals/footer";
 @import "./partials/under-construction/construction";
 @import "./partials/globals/header";
 
 // #SajoTemplates
+@import "./templates/single-post-template";
+@import "./templates/home-template";
 @import "./templates/under-construction-template";
